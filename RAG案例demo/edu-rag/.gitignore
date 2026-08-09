@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+
+# 日志
+logs/
+*.log
+
+# 模型权重（体积大，不入库，需按 README 说明自行下载）
+rag_qa/models/
+rag_qa/core/bert_results/
+
+# 本地数据库/数据目录
+mysql_qa/db/logs/
